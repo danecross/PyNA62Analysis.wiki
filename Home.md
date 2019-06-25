@@ -8,8 +8,8 @@ rcurrent/NA62Analysis/Templates/templateAnalyzer.cc
 rcurrent/NA62Analysis/Templates/templateAnalyzer.hh
 
 ## TODO:
-(1) Make the Builder create a python script
-(2) Have the python script do exactly the same thing as the C++ script 
+- Make the Builder create a python script
+- Have the python script do exactly the same thing as the C++ script 
 
 
 ### Notes on NA62AnalysisBuilder.py:
