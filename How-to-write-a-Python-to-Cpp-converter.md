@@ -156,4 +156,4 @@ import spam
 spam.system("ls -l")
 exit()
 ```
-You should get something that looks exactly like what you get when you type in "ls -l" on your command line.
+You should get something that looks exactly like what you get when you type in `ls -l` on your command line.
