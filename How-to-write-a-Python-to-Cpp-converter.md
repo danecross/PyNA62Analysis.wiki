@@ -143,6 +143,11 @@ Notes:
 3. Unpack tar file in the same directory, because I am impatient
 4. Run the install. 
 
+So you don't have to type these commands in every time, cd into the SummerProject/ConversionExample/MakeSpamDist/ directory and type in the following: 
+```
+source compile_spam.sh
+```
+
 As a quick check that everything is correct, run the following:
 ```
 python 
