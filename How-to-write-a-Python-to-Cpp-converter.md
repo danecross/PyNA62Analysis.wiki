@@ -157,3 +157,5 @@ spam.system("ls -l")
 exit()
 ```
 You should get something that looks exactly like what you get when you type in `ls -l` on your command line.
+
+**if you get errors saying types are undefined, check that you are running Python3 and not an earlier version**
