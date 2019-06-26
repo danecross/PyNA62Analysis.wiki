@@ -14,7 +14,7 @@ This thing is a little nebulous, but once it's set up, I think it will be easy t
 
 ```
 #define PY_SIZE_T_CLEAN
-#include <Python.h> # <-- this is accessible only in Python 3, which CERN does not have installed. Annoyingly.
+#include <Python.h> # <-- this is accessible only in Python 3. More on this later. 
 ```
 
 There are four main components to the Module code: 
@@ -131,17 +131,25 @@ And save the setup.py
 
 So now everything is set up, all we have to do is type the following commands into the terminal: 
 ```
-python setup.py sdist          # 1
-cd dist/                       # 2
-tar -xvf spam-1.0.tar.gz       # 3
-cd spam-1.0/                   
-python setup.py install        # 4
+python3 setup.py sdist             # 1
+cd dist/                           # 2
+cp spam-1.0.tar.gz ~/              # 3
+cd
+tar -xvf spam-1.0.tar.gz           # 3
+cd spam-1.0/
+python3 setup.py install --user    # 4
+cd 
+
+rm spam-1.0.tar.gz
+rm -r spam-1.0/                    # 5
 ```
 Notes: 
 1. This calls the PyInit_ function and creates a dist/ directory and a MANIFEST file. 
 2. The dist/ directory contains our tar file, which we can unpack anywhere and `import spam` will work. 
-3. Unpack tar file in the same directory, because I am impatient
-4. Run the install. 
+3. Unpack tar file in the home directory, for tidiness purposes
+4. Run the install. NOTE that this is being installed using python3, not python and we are installing in the user directory, because install permissions. 
+5. clean up
+
 
 So you don't have to type these commands in every time, cd into the SummerProject/ConversionExample/MakeSpamDist/ directory and type in the following: 
 ```
@@ -150,12 +158,10 @@ source compile_spam.sh
 
 As a quick check that everything is correct, run the following:
 ```
-python 
+python3 
 
 import spam
 spam.system("ls -l")
 exit()
 ```
 You should get something that looks exactly like what you get when you type in `ls -l` on your command line.
-
-**if you get errors saying types are undefined, check that you are running Python3 and not an earlier version**
