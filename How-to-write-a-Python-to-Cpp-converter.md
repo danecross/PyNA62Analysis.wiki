@@ -1,7 +1,7 @@
 In essence, there are two main components to making a C++ extension:
 
-1. the C++ module code to make the package
-2. the setup.py to export the package
+1. the C++ module code to make the module
+2. the setup.py to export the module
 
 I will walk through the ConversionExample in the main directory. It was basically ripped off of the Python Docs, but there are a few notes that are relevant to our case, and the information is a little spread out. 
 
@@ -100,3 +100,55 @@ PyMODINIT_FUNC PyInit_spam(void){
 ```
 
 The above is pretty self-explanitory. 
+
+
+## Exporting the Module
+Now we need a mechanism that will call the PyInit_ function to make it an importable module. This is where source distributions come in handy. There is really only one thing to understand here: the setup.py file. After that it's just a few command line calls and you've got yourself a package. 
+
+### setup.py
+This gives the sdist compiler all it needs to understand where to put the module code and information. Because all of our code is C++ extension (completely not pure if you will), I will only talk about how to put Extensions into the file. 
+
+#### Import Statements:
+```
+from distutils.core import setup, Extension
+```
+
+#### Make an Extension Module: 
+```
+spam_module = Extension('spam', sources=['spammodule.cpp'], language='C++', )
+```
+
+#### Call the library setup function:
+```
+setup(name='spam',
+      version='1.0',
+      ext_modules=[spam_module],
+      )
+```
+And save the setup.py
+
+*Almost Done*
+
+So now everything is set up, all we have to do is type the following commands into the terminal: 
+```
+python setup.py sdist          # 1
+cd dist/                       # 2
+tar -xvf spam-1.0.tar.gz       # 3
+cd spam-1.0/                   
+python setup.py install        # 4
+```
+Notes: 
+1. This calls the PyInit_ function and creates a dist/ directory and a MANIFEST file. 
+2. The dist/ directory contains our tar file, which we can unpack anywhere and `import spam` will work. 
+3. Unpack tar file in the same directory, because I am impatient
+4. Run the install. 
+
+As a quick check that everything is correct, run the following:
+```
+python 
+
+import spam
+spam.system("ls -l")
+exit()
+```
+You should get something that looks exactly like what you get when you type in "ls -l" on your command line.
