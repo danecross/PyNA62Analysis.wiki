@@ -10,6 +10,8 @@ The example from the docs is pretty straightforward: we are wrapping a built-in 
 ## C++ Module
 This thing is a little nebulous, but once it's set up, I think it will be easy to add functions. **This is all done in one file** (per Module -- if we need more modules we will cross that bridge).
 
+##### NOTE: this is only for functions. If we need to build classses, go [here](#I will add this link in a bit.)
+
 #### Import statements: 
 
 ```
