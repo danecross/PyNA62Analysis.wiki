@@ -13,3 +13,8 @@ rcurrent/NA62Analysis/Templates/templateAnalyzer.hh
     - Write C++ converter
     - Write Python template 
 
+Wikis Cover:
+- How to write Python wrapper for C++ functions [and classes]
+    - Error Handling
+    - Argument Parsing
+- 
