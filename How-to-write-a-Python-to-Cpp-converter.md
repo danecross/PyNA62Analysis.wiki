@@ -67,7 +67,7 @@ Notes:
 1. These four arguments are what you need to register the method. They are: 
     - "system" -- this is will be the method you call after you import the module. In this case, we call `"spam.system(..)"`
     - spam_system -- this is the wrapper method name. 
-    - METH_VARARGS -- this tells `PyArg_ParseTuple()` [how to parse the arguments](https://github.com/danecross/SummerProject/wiki/PyArg_ParseTuple()-Cheat-Sheet). 
+    - METH_VARARGS -- this tells `PyArg_ParseTuple()` [how to parse the arguments](https://github.com/danecross/SummerProject/wiki/PyArg_ParseTuple()-Cheat-Sheet). We can also use METH_NOARGS. 
     - "execute shell command." -- this is for the documentation. Just give a short description of the method and what it does. 
 2. This is in every implementation that I have seen. Not sure what it does, don't really care. 
 
