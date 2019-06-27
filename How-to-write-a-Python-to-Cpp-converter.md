@@ -88,7 +88,7 @@ Notes:
 1. From the Python Docs:
 > Size of the per-interpreter state if the Module. -1 if module keeps state in Global Variables. 
 
-From what I can understand if we have an object this will not be -1. Will do more research. 
+From what I can understand this will probably always be -1.  
 
 ### Initialization Function
 This is where library magic comes in and makes us an executable without anymore thinking. In this function we call another function and badabing we have a shiny new Module. 
