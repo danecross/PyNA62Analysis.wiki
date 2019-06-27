@@ -47,7 +47,7 @@ static PyObject* spam_system(PyObject *self, PyObject *args){
 Notes on this: 
 1. *command is apart of the Python.h library
 2. sts is where we will be storing our result. This will change with what the method returns
-3. error handling is difficult and I may make another wiki on how to deal with it. She's a complicated creature but also super necessary. 
+3. error handling is difficult and I made [another wiki](https://github.com/danecross/SummerProject/wiki/Errors-in-the-Method-Wrapper-and-How-to-Handle-Them) on how to deal with it. She's a complicated creature but also super necessary. 
 4. Finally, we actually call the function
 5. PyLong and C/C++ long are different, thankfully the Python.h library has a conversion method. 
 
