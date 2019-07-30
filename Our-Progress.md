@@ -1,15 +1,17 @@
 remember to `git pull` before working and commit and push all of your work at the end of the day.
 
 ## BaseAnalysis
-- basic configuration 
-- Init()
-- AddAnalyzer()
+- basic configuration [DONE]
+- Init()              [DONE]
+- AddAnalyzer()       [DONE]
 
 ## Analysis (user methods wrappers)
-- MC addParticle()
-- MC GetEvent()
-- MCstatus()
-- 
+- MC addParticle()    [DONE]
+- MC GetEvent()       [DONE]
+- MCstatus()          [DONE]
+- GetOutput(..)       [IN PROGRESS]
 
 ## Wrapped Classes
-- Event (from Event.hh) 
+- Event (from Event.hh)     [DONE]
+- TVector3 (from ROOT)      [IN PROGRESS]
+- 
