@@ -6,10 +6,11 @@ remember to `git pull` before working and commit and push all of your work at th
 - AddAnalyzer()       [DONE]
 
 ## Analysis (user methods wrappers)
-- MC addParticle()    [DONE]
-- MC GetEvent()       [DONE]
-- MCstatus()          [DONE]
-- GetOutput(..)       [IN PROGRESS]
+- MC addParticle()           [DONE]
+- MC GetEvent()              [DONE]
+- MCstatus()                 [DONE]
+- GetOutput(..)              [IN PROGRESS]
+- BookHisto(new TH1I..)      [DONE]
 
 ## Wrapped Classes
 - Event (from Event.hh)     [DONE]
