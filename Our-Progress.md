@@ -13,5 +13,4 @@ remember to `git pull` before working and commit and push all of your work at th
 
 ## Wrapped Classes
 - Event (from Event.hh)     [DONE]
-- TVector3 (from ROOT)      [IN PROGRESS]
-- 
+- TVector3 (from ROOT)      [?]
