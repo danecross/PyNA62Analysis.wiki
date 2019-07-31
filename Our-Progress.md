@@ -11,6 +11,8 @@ remember to `git pull` before working and commit and push all of your work at th
 - MCstatus()                 [DONE]
 - GetOutput(..)              [IN PROGRESS]
 - BookHisto(new TH1I..)      [DONE]
+- RequestTree(..)            [DONE]
+- RegisterOutput(..)         [IN PROGRESS]
 
 ## Wrapped Classes
 - Event (from Event.hh)     [DONE]
