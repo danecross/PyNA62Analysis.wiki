@@ -17,6 +17,7 @@ remember to `git pull` before working and commit and push all of your work at th
 - bookHistoArray(..)         [IN PROGRESS]
 
 
-## Wrapped Classes
+## Classes Wrapped in WrapperObject
 - Event (from Event.hh)     [DONE]
-- TVector3 (from ROOT)      [?]
+- TVector3 (from ROOT)      [DONE]
+- TDetectorVEvent           [DONE]
