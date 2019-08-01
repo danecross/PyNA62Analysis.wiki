@@ -9,11 +9,13 @@ remember to `git pull` before working and commit and push all of your work at th
 - MC addParticle()           [DONE]
 - MC GetEvent()              [DONE]
 - MCstatus()                 [DONE]
-- GetOutput(..)              [IN PROGRESS]
+- GetOutput(..)              [DONE]
 - BookHisto(new TH1I..)      [DONE]
 - RequestTree(..)            [DONE]
 - RegisterOutput(..)         [DONE]
 - GetEvent<Template>()       [DONE]
+- bookHistoArray(..)         [IN PROGRESS]
+
 
 ## Wrapped Classes
 - Event (from Event.hh)     [DONE]
