@@ -13,7 +13,7 @@ remember to `git pull` before working and commit and push all of your work at th
 - BookHisto(new TH1I..)      [DONE]
 - RequestTree(..)            [DONE]
 - RegisterOutput(..)         [DONE]
-- GetEvent<Template>()       [IN PROGRESS]
+- GetEvent<Template>()       [DONE]
 
 ## Wrapped Classes
 - Event (from Event.hh)     [DONE]
