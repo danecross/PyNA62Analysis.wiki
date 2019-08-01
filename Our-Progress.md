@@ -15,7 +15,8 @@ remember to `git pull` before working and commit and push all of your work at th
 - RegisterOutput(..)         [DONE]
 - GetEvent<Template>()       [DONE]
 - bookHistoArray(..)         [DONE]
-- BookCounter(..)            [IN PROGRESS]
+- BookCounter(..)            [DONE]
+- IncrementCounter(..)       [IN PROGRESS]
 
 
 ## Classes Wrapped in WrapperObject
