@@ -16,10 +16,13 @@ remember to `git pull` before working and commit and push all of your work at th
 - GetEvent<Template>()       [DONE]
 - bookHistoArray(..)         [DONE]
 - BookCounter(..)            [DONE]
-- IncrementCounter(..)       [IN PROGRESS]
+- IncrementCounter(..)       [DONE]
 
 
 ## Classes Wrapped in WrapperObject
 - Event (from Event.hh)     [DONE]
 - TVector3 (from ROOT)      [DONE]
 - TDetectorVEvent           [DONE]
+
+## Methods for classes in WrapperObject
+- Event.GetPosition()             [IN PROGRESS]
