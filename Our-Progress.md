@@ -17,6 +17,7 @@ remember to `git pull` before working and commit and push all of your work at th
 - bookHistoArray(..)         [DONE]
 - BookCounter(..)            [DONE]
 - IncrementCounter(..)       [DONE]
+- FillHisto(..)              [IN PROGRESS]
 
 
 ## Classes Wrapped in WrapperObject
