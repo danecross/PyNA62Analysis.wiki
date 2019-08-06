@@ -4,6 +4,7 @@ remember to `git pull` before working and commit and push all of your work at th
 - basic configuration [DONE]
 - Init()              [DONE]
 - AddAnalyzer()       [DONE]
+- PrintInfo()         [CREATED] -- prints information about registered analyzers, counters, etc. for debugging
 
 ## Analysis (user methods wrappers)
 - MC addParticle()           [DONE]
