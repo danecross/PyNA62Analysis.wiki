@@ -27,4 +27,4 @@ remember to `git pull` before working and commit and push all of your work at th
 
 ## Methods for classes in WrapperObject
 - Event.GetPosition()             [IN PROGRESS]
-- TDetectorEEvent.getNCandidates()[DONE]
+- TDetectorEEvent.getNCandidates()[IN PROGRESS] 
