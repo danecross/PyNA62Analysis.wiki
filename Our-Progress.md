@@ -20,12 +20,12 @@ remember to `git pull` before working and commit and push all of your work at th
 - IncrementCounter(..)       [DONE]
 - FillHisto(..)              [IN PROGRESS]
 
-
-## Classes Wrapped in WrapperObject
+## WrapperObject
+### Classes Wrapped in WrapperObject
 - Event (from Event.hh)     [DONE]
 - TVector3 (from ROOT)      [DONE]
 - TDetectorVEvent           [DONE]
 
-## Methods for classes in WrapperObject
+### Methods for classes in WrapperObject
 - Event.GetPosition()             [IN PROGRESS]
 - TDetectorEEvent.getNCandidates()[IN PROGRESS] 
